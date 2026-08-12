@@ -13,13 +13,6 @@
 [![Backend API](https://img.shields.io/badge/Backend_API-46E3B7?style=for-the-badge&logo=render&logoColor=white)](https://michel-massaad-tp2-prog4-2026-c1.onrender.com/api)
 
 </div>
-
----
-
-## 📸 Capturas
-
-> _Agregar screenshots del feed, el perfil y el dashboard de estadísticas acá._
-
 ---
 
 ## ✨ Qué hace
@@ -110,9 +103,6 @@ cd frontend
 npm install
 npm start
 ```
-
-> ⚠️ El backend en producción corre en el plan gratuito de Render. Si el primer request tarda hasta 60 segundos, es el "cold start" del servidor durmiéndose por inactividad — los requests siguientes son inmediatos.
-
 ---
 
 ## 📁 Estructura del proyecto
